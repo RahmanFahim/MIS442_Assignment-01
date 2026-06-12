@@ -1,0 +1,148 @@
+/* Import two Google Fonts: Montserrat (Headings) & Roboto (Body) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap');
+
+/* Global Styles & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6; /* Light gray-blue background */
+    color: #333333; /* Dark gray text */
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a252c;
+    margin-bottom: 15px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #2c3e50;
+    padding: 15px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Box shadow requirement */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px; /* Size requirement */
+    font-weight: 500;
+    padding: 8px 16px; /* Padding requirement */
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #34495e; /* Hover background color */
+}
+
+/* Main Content Area */
+main {
+    width: min(1000px, calc(100% - 24px));
+    margin: 40px auto; /* Margin requirement */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Image Styling */
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* External Link Styling */
+.external-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #3498db;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.external-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   FLEXBOX LAYOUT (Used on index.html) 
+   ========================================= */
+.flex-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.flex-item {
+    flex: 1;
+}
+
+/* =========================================
+   GRID LAYOUT (Used on energy.html) 
+   ========================================= */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 12px 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: calc(100% - 16px);
+        padding: 16px;
+        margin: 20px auto;
+    }
+
+    .flex-container,
+    .grid-container {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .flex-item {
+        width: 100%;
+    }
+}
